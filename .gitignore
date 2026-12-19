@@ -1,0 +1,31 @@
+# All downloaded raw inputs and generated per-variant results belong in .work.
+.work/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.part
+*.zip
+*.gz
+*.pdb
+*.cif
+*.pt
+*.pth
+*.pkl
+/results/generated/
+# Prevent accidental use of the preserved reconstruction directory as a work directory.
+/reconstruction/**/raw/*
+!/reconstruction/scientific_correction/raw/rasp_tree.json
+/reconstruction/comparative_position/results/
+/reconstruction/external_validation/results/
+/reconstruction/external_validation/edit
+/reconstruction/scientific_correction/results/*
+!/reconstruction/scientific_correction/results/matched_construct_candidates.csv
+/reconstruction/director_C1/*.csv
+/reconstruction/m6/submission/
+/reconstruction/m6/support/

@@ -1,0 +1,140 @@
+{
+  "sha": "72ebd012e1f99f24d0cb3a2c4fed1ce23d6f70a4",
+  "tree": [
+    {
+      "path": "data/train/downstream/structure/raw/1AH9.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1ARZ.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1AUO.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1B73.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1BRW.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1C5H.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1D4A.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1DHF.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1DO6.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1DQ8.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1JC5.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1JM7.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1KAZ.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1L0O.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1LCB.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1OG2.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1P1X.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1PS1.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1RR6.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1UBI.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1VUB.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1WYW.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/1ZG4.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2CG9.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2GRN.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2H8H.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2OCP.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2PFL.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2R4R.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/2YP7.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/3COQ.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/3S4Y.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/3SO6.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/3UBT.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/3UFJ.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/4CMP.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/4COO.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/4HEX.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/4QO1.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/4QTA.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/5E95.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/6B0N.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/6BVC.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/6M17.pdb"
+    },
+    {
+      "path": "data/train/downstream/structure/raw/6R5K.pdb"
+    }
+  ]
+}

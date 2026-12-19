@@ -1,0 +1,9 @@
+{
+  "title": "Beyond Global Correlation: Disentangling Positional Sensitivity and Substitution-Specific Discrimination in Protein Stability Prediction — Reproducibility Package",
+  "creators": [{"name": "Fu, Winston", "orcid": "0009-0003-8266-2840"}],
+  "description": "M6.0 release candidate: source-retrieval and analytical reproducibility code, versioned references, aggregate outputs, and publication figures for a secondary computational benchmark.",
+  "version": "1.0.0-rc.3",
+  "resource_type": "software",
+  "keywords": ["protein stability", "deep mutational scanning", "covariance decomposition", "reproducibility"],
+  "notes": "Draft only. Original software is MIT-licensed. Account eligibility, actual release version and data rights require approval. No DOI or publication date assigned. Not an upload-ready Zenodo API payload."
+}

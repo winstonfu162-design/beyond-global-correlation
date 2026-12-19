@@ -1,0 +1,32 @@
+field_or_group	meaning	units_or_convention
+domain_ID; uniprot_ID	Source domain construct key and accession; final underscore integer is starting reference position	Identifiers; not interchangeable with full-length protein
+family	Pfam or source grouping from penultimate domain key	Pfam-label group; not proof of independence
+position; wt_aa; mut_aa	Reference residue and canonical single-substitution identities	One-based reference numbering
+local; pos; pre; post	One-based construct position, external residue position, WT and alternate identity	local=position−domain start+1; external pos=local−offset
+pdb_id; chain; relative_path	External construct key, chain and deposited structure file	Source construct identifiers
+sequence; reconstructed_wt; aa_seq	WT or mutant construct sequence as named	Canonical residue strings; exact substring containment
+offset; overlap; exact; unique	Alignment offset, shared sequence length, equality and unique containment flag	offset=local−external position; residues; Boolean
+length; length_dom; length_ext; dom_len; ext_len	Construct sequence lengths	Residues
+y; y_dom	Primary loss-oriented abundance when in abundance table; y_dom always abundance	−scaled_fitness; normalized source units
+sigma	Source scaled_fitness_sigma	Source uncertainty in scaled abundance units; not used as weights
+raw_y	Original source folding measurement	−ddG_ML, kcal/mol as source
+ddG_experimental; dutton_y	Dutton-curated stability effect	As deposited, loss-oriented kcal/mol
+fig3_y; y_ext	Source Figure 3 outcome; y_ext is representation-specific source outcome	−ddg_ALT in Figure3; Dutton curated y in other joined records; Raw uses raw_y not y_ext
+ddg_A … ddg_Y	Source Figure 3 substitution-specific columns	kcal/mol, native sign; −ddg_ALT used
+RaSP; FoldX; RaSP_dom; RaSP_ext; FoldX_dom; FoldX_ext	Deposited stability score vector, suffix identifies source	As deposited, interpreted larger destabilization; not recalculated
+Grantham; Grantham_dom; Grantham_ext	Fixed Grantham substitution distance	Dimensionless; WT/ALT identities
+rsasa	Source relative solvent accessibility field, carried through	Source scale untransformed; not used in estimands
+b_factor	Deposited structural atom B-factor field, carried through	Source convention; not assumed pLDDT; not used in estimands
+wt_match; _merge	WT check and pandas join-indicator	Boolean/categorical
+cluster_0.4; cluster_0.6; cluster_1.0; ext_cluster	Connected component IDs using normalized Levenshtein similarity threshold	Categorical labels; main external threshold 0.6
+WT_cluster	Original Tsuboyama source WT group	Source ID
+max_domainome_edit_similarity; domainome_exact_containment	Maximum normalized sequence similarity and exact substring status	0–1, Boolean
+deltaG_95CI	Source experimental uncertainty field	Source kcal/mol; not used as weight
+source_difference	Dutton curated minus original loss-oriented folding value	kcal/mol
+pair; dataset; endpoint; input; predictor	Composite construct pair; Raw/Dutton/Figure3; y_dom/raw_y/y_ext; dom/ext score vector; model	Categorical
+sites; variants; constructs; pairs; families	Retained informative sites, substitution rows, constructs, pair and group counts	Counts, not independent observations
+total; between; within; between_component; within_component	Weighted Pearson r and additive normalized covariance components	Dimensionless; not explained variance
+mean_site_rho; rho; grantham_site_rho; grantham; paired_rho_delta; delta	Mean within-site Spearman; paired difference on finite common site denominator	Dimensionless; predictor minus Grantham
+abundance; folding; difference; estimate; lo; hi	Paired rank contrast summaries; folding minus abundance; bootstrap estimate and percentile limits	Dimensionless
+min_substitutions; positive_pairs	Minimum per-site substitution count; number of positive pair differences	Counts
+*_primary_rows; *_joined_rows; *_retained_rows; *_retained_sites	Pair-level primary pool, exact join, retained shared informative rows and positions	Counts, representation-specific; zero may reflect primary exclusions

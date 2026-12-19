@@ -1,0 +1,3 @@
+-r reconstruction/upstream/requirements.txt
+# Figure conversion dependency, observed in successful frozen replay:
+Pillow==13.0.0

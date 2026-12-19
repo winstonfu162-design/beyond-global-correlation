@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this version and the associated manuscript when its bibliographic details are available."
+title: "Beyond Global Correlation: Disentangling Positional Sensitivity and Substitution-Specific Discrimination in Protein Stability Prediction"
+type: software
+authors:
+  - given-names: Winston
+    family-names: Fu
+    orcid: "https://orcid.org/0009-0003-8266-2840"
+version: 1.0.0
+abstract: "Source-retrieval and reproducibility code for the M6.0 research manuscript comparing positional and substitution-specific discrimination in abundance and folding-energy benchmarks."
+keywords:
+  - protein stability
+  - deep mutational scanning
+  - covariance decomposition
+  - reproducibility
