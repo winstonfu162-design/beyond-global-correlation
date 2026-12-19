@@ -24,6 +24,6 @@ The contrast persisted when the same substitutions and predictor scores were eva
 
 The [source manifest](reconstruction/upstream/source_manifest.tsv) lists the original inputs, download URLs and checksums. The [data dictionary](reconstruction/Data_dictionary.tsv) defines the analysis fields. Follow the [reproduction guide](documentation/REPRODUCTION.md) from the repository root to rebuild the tables and figures in a separate working directory.
 
-The manuscript and cover letter are supplied separately to the journal. The [manuscript-linked revision](https://github.com/winstonfu162-design/protein-stability-benchmark/tree/1256710b2f2ebde16439c19c91d0a00dc2379c52) preserves the cited analysis files.
+The manuscript and cover letter are supplied separately to the journal. The [earlier repository revision](https://github.com/winstonfu162-design/protein-stability-benchmark/tree/1256710b2f2ebde16439c19c91d0a00dc2379c52) preserves the original analysis files. Use the revision of this repository cited in the manuscript for the corrected supporting information.
 
 [Citation metadata](CITATION.cff) · [License scope](LICENSE_SCOPE.md) · [Source attribution](reconstruction/SOURCE_ATTRIBUTION.md) · [Historical records](historical/)
