@@ -1,4 +1,7 @@
 # M6.0 source-retrieval reconstruction candidate
+
+> **Historical note (19 December 2026).** The staging and validation notes below describe the 17 December candidate. The pending software-license decision and deposit status have since been superseded. This repository is public. The [MIT license](../LICENSE) applies to original software as described in [License scope](../LICENSE_SCOPE.md). Third-party materials retain their own terms. See the [current reproduction guide](../documentation/REPRODUCTION.md) and [public-source check](../documentation/PUBLIC_SOURCE_CHECK.md).
+
 Manuscript: Beyond Global Correlation: Disentangling Positional Sensitivity and Substitution-Specific Discrimination in Protein Stability Prediction
 This staged package excludes third-party deposited predictor matrices, per-variant measurement tables, sequences/structures, model weights, publisher PDFs and original bulk data; the source manifest specifies exact URLs, bytes, SHA-256 and frozen repository commits. Includes original analysis scripts, independently derived candidate construct identifiers (seed for an auxiliary diagnostic, regenerated and compared), factual Grantham lookup values (Grantham 1974, Table 2; cite https://doi.org/10.1126/science.185.4154.862), frozen aggregate comparison outputs and a derived list of public training-file paths. Code license and rights to original work await author confirmation. No blanket license or legal assurance for third-party content. No deposit authorized.
 Use a clean extraction, Python 3.12.16, g++, 8+ GB free disk. Run:
